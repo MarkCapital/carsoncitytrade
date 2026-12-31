@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T14:52:08+00:00",
+  "updatedAt": "2026-12-31T15:05:07+00:00",
   "spot": {
-    "silver": 42.858,
-    "gold": 3577.256,
+    "silver": 43.0735,
+    "gold": 3591.511,
     "source": "Swissquote XAG/USD + XAU/USD"
   },
   "notes": [
